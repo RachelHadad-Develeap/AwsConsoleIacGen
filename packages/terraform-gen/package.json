@@ -1,0 +1,17 @@
+{
+  "name": "@act/terraform-gen",
+  "version": "1.0.0",
+  "description": "Convert AWS Console actions to Terraform HCL",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "test": "vitest run",
+    "test:watch": "vitest"
+  },
+  "devDependencies": {
+    "typescript": "^5.3.3",
+    "vitest": "^1.1.1"
+  }
+}

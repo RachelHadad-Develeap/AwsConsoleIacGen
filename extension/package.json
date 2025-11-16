@@ -1,0 +1,20 @@
+{
+  "name": "@aws-iac/extension",
+  "version": "1.0.0",
+  "description": "Chrome extension to capture AWS Console API calls",
+  "type": "module",
+  "scripts": {
+    "dev": "vite build --watch",
+    "build": "vite build",
+    "pack-ext": "node scripts/pack.js"
+  },
+  "dependencies": {
+    "@aws-iac/shared-types": "workspace:*"
+  },
+  "devDependencies": {
+    "@types/chrome": "^0.0.256",
+    "vite": "^5.0.10",
+    "vite-plugin-static-copy": "^1.0.0",
+    "archiver": "^6.0.1"
+  }
+}

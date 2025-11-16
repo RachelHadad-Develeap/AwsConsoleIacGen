@@ -1,0 +1,27 @@
+{
+  "name": "aws-console-iac-gen",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Chrome extension that captures AWS Console actions and generates IaC code using AI",
+  "scripts": {
+    "dev": "pnpm --filter server dev",
+    "dev:ext": "pnpm --filter extension dev",
+    "build": "pnpm -r build",
+    "lint": "eslint . --ext .js,.ts",
+    "format": "prettier --write \"**/*.{js,ts,json,md}\"",
+    "pack-ext": "pnpm --filter extension pack-ext"
+  },
+  "devDependencies": {
+    "@types/node": "^20.10.6",
+    "@typescript-eslint/eslint-plugin": "^6.17.0",
+    "@typescript-eslint/parser": "^6.17.0",
+    "eslint": "^8.56.0",
+    "eslint-config-prettier": "^9.1.0",
+    "prettier": "^3.1.1",
+    "typescript": "^5.3.3"
+  },
+  "engines": {
+    "node": ">=18.0.0",
+    "pnpm": ">=8.0.0"
+  }
+}
